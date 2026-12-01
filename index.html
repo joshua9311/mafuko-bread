@@ -191,6 +191,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .product-photo-wide{background:linear-gradient(145deg,#f5eadb,#fff8ed)}
 @media(max-width:700px){.product-gallery{grid-template-columns:1fr;gap:16px}.product-photo{min-height:260px;border-radius:18px}.product-photo img{min-height:260px;max-height:390px;padding:10px}}
 
+
+.brand-photo-caption{position:absolute;left:18px;right:18px;bottom:16px;padding:12px 15px;border-radius:10px;background:rgba(56,37,29,.88);color:#fff;text-align:center;font:700 13px Arial,sans-serif;letter-spacing:.09em}
+.product-photo{position:relative}
 </style>
 </head>
 <body>
@@ -265,10 +268,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
  </div></div></section>
 <section class="section products" id="products"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Our Bread Brands</div><h2>Our Bread Brands</h2></div>
-<div class="brand-showcase" aria-label="Our bread brands">
-<div class="brand-logo mafuko-logo"><span>MAFUKO</span></div>
-<div class="brand-logo oven-logo"><span>Oven <b>Fresh</b></span></div>
-<div class="brand-logo nation-logo"><span>NATION PRIDE</span></div>
+<div class="product-gallery">
+<figure class="product-photo product-photo-wide"><img src="/images/mafuko-nation-pride.webp" alt="Mafuko Brown Bread and Nation Pride packaging"><figcaption class="brand-photo-caption">MAFUKO · NATION PRIDE</figcaption></figure>
+<figure class="product-photo"><img src="/images/oven-fresh.webp" alt="Oven Fresh bread packaging"><figcaption class="brand-photo-caption">OVEN FRESH</figcaption></figure>
 </div>
 </div></section>
 
