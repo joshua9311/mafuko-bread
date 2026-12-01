@@ -82,6 +82,29 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .hero-product-note small{font-size:10px;color:#817568;margin-top:3px}
 @media(max-width:800px){.hero-product-note{right:-4px;bottom:18px}}
 @media(max-width:520px){.hero-product-note{padding:10px 12px;right:-3px;bottom:10px}.hero-product-note b{font-size:12px}.hero-product-note small{font-size:9px}.hero-highlights{gap:10px 15px}}
+
+/* Full-bleed bakery photo hero */
+.hero{position:relative;isolation:isolate;min-height:650px;display:flex;align-items:center;color:#fff;background-color:#38251d;background-image:linear-gradient(90deg,rgba(35,21,14,.91) 0%,rgba(35,21,14,.78) 43%,rgba(35,21,14,.28) 100%),url("https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=2200&q=90");background-size:cover;background-position:center 52%;animation:hero-drift 24s ease-in-out infinite alternate}
+@keyframes hero-drift{from{background-position:48% 48%}to{background-position:53% 55%}}
+.hero-grid{position:relative;z-index:1;display:block;width:100%;padding-top:30px;padding-bottom:30px}
+.hero-grid>div:first-child{max-width:650px}
+.hero-art{display:none}
+.hero .eyebrow{color:#f2c47b}
+.hero .eyebrow:before{background:#f2c47b}
+.hero h1{color:#fff;max-width:640px;text-shadow:0 3px 24px rgba(0,0,0,.22)}
+.hero h1 em{color:#f2c47b}
+.hero-copy{color:rgba(255,255,255,.86);max-width:540px}
+.hero .btn{background:#d97736;border-color:#d97736;color:#fff}
+.hero .btn.secondary{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.62);color:#fff;backdrop-filter:blur(8px);box-shadow:none}
+.hero-highlights{border-color:rgba(255,255,255,.28)}
+.hero-highlights span{color:rgba(255,255,255,.82)}
+.hero-highlights b{color:#f2c47b}
+.hero-note{color:rgba(255,255,255,.76)}
+.hero-note strong{color:#fff}
+@media(max-width:800px){.hero{min-height:620px;background-position:58% center;padding:55px 0}.hero-grid{padding-top:20px;padding-bottom:20px}}
+@media(max-width:520px){.hero{min-height:590px;background-position:60% center}.hero-grid>div:first-child{max-width:100%}.hero-copy{font-size:14px}.hero-highlights{gap:10px 14px}}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
+
 </style>
 </head>
 <body>
