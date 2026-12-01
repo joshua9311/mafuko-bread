@@ -105,6 +105,35 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(max-width:520px){.hero{min-height:590px;background-position:60% center}.hero-grid>div:first-child{max-width:100%}.hero-copy{font-size:14px}.hero-highlights{gap:10px 14px}}
 @media(prefers-reduced-motion:reduce){.hero{animation:none}}
 
+
+/* Three-image cinematic homepage slideshow */
+.hero-slider{min-height:690px;position:relative;display:flex;align-items:center;overflow:hidden;background:#2c1b12;padding:78px 0 104px;isolation:isolate}
+.hero-slides,.hero-slide,.hero-shade{position:absolute;inset:0}
+.hero-slides{z-index:-2}
+.hero-slide{opacity:0;background-image:var(--hero-image);background-size:cover;background-position:center 52%;transform:scale(1.045);transition:opacity 1.15s ease,transform 7s ease}
+.hero-slide.active{opacity:1;transform:scale(1)}
+.hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(31,18,11,.88) 0%,rgba(31,18,11,.72) 48%,rgba(31,18,11,.25) 100%),linear-gradient(0deg,rgba(31,18,11,.32),transparent 45%)}
+.hero-slider .hero-grid{display:block;position:relative;z-index:1;width:100%;padding:0}
+.hero-content{max-width:670px}
+.hero-slider .eyebrow{color:#f5ca7c}.hero-slider .eyebrow:before{background:#f5ca7c}
+.hero-slider h1{color:#fff;text-shadow:0 3px 24px #0005}.hero-slider h1 em{color:#f4c26e}
+.hero-slider .hero-copy{color:#fff;max-width:550px}
+.hero-slider .hero-note{color:#f5eadc}.hero-slider .hero-note strong{color:#fff}
+.hero-slider .hero-highlights{border-color:#ffffff55}.hero-slider .hero-highlights span{color:#fff}.hero-slider .hero-highlights b{color:#f5c879}
+.hero-slider .btn{background:#d97736;border-color:#d97736;color:#fff}.hero-slider .btn.secondary{background:#ffffff18;border-color:#ffffff99;color:#fff;backdrop-filter:blur(8px)}
+.hero-brand-pack{position:absolute;right:10%;bottom:15%;padding:17px 27px 15px;border-radius:12px;background:linear-gradient(135deg,#fff9e9,#f4dfb4);color:#a9251e;border:5px solid #d89b36;box-shadow:0 16px 50px #0005;font:800 28px Georgia,serif;letter-spacing:.02em;transform:rotate(-5deg);text-align:center}
+.hero-brand-pack span{display:block;font:800 14px var(--sans);letter-spacing:.2em;color:#253b65;margin-top:1px}
+.hero-controls{position:absolute;z-index:3;left:0;right:0;bottom:28px;display:flex;align-items:center;justify-content:center;gap:20px}
+.hero-arrow{width:42px;height:42px;border:1px solid #ffffff88;border-radius:50%;background:#1d130c66;color:#fff;font-size:27px;line-height:1;cursor:pointer;transition:.2s}
+.hero-arrow:hover{background:#d97736;border-color:#d97736}
+.hero-dots{display:flex;gap:9px;align-items:center}
+.hero-dot{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#ffffff88;cursor:pointer;transition:width .25s,background .25s}
+.hero-dot.active{width:27px;border-radius:9px;background:#f5c879}
+.hero-caption{position:absolute;right:34px;bottom:39px;color:#ffffffb8;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:800px){.hero-slider{min-height:640px;padding:65px 0 115px}.hero-shade{background:linear-gradient(90deg,rgba(31,18,11,.84),rgba(31,18,11,.46)),linear-gradient(0deg,rgba(31,18,11,.45),transparent 55%)}.hero-brand-pack{right:6%;bottom:18%;font-size:21px;padding:12px 19px}.hero-caption{display:none}}
+@media(max-width:520px){.hero-slider{min-height:650px;padding:54px 0 110px}.hero-content{max-width:100%}.hero-slider h1{font-size:clamp(42px,12vw,58px)}.hero-slider .hero-highlights{gap:10px 14px}.hero-controls{bottom:25px}.hero-arrow{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none;transform:none}.hero-slide.active{transform:none}}
+
 </style>
 </head>
 <body>
@@ -115,7 +144,26 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 <nav class="mobile-links"><a href="#home">Home</a><a href="#about">Our Story</a><a href="#products">Products</a><a href="#quality">Our Promise</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">A taste of home · Meru, Kenya</div><h1>Good bread brings <em>us together.</em></h1><p class="hero-copy">From the first slice at breakfast to the last bite shared around the table, make every moment a little more memorable with Mafuko Bread.</p><div class="actions"><a class="btn" href="#products">Explore our range <span>→</span></a><a class="btn secondary" href="#about">Discover Mafuko</a></div><div class="hero-highlights"><span><b>01</b> Everyday loaves</span><span><b>02</b> Brown &amp; sweet bread</span><span><b>03</b> Cakes &amp; pastries</span></div><p class="hero-note"><strong>Customer rating:</strong> 4.0 out of 5 · 336 Google reviews</p></div><div class="hero-art"><img class="hero-photo" src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=1200&q=90" alt="Freshly baked golden bread loaves"><div class="hero-stamp">Fresh moments<br>start here<span>Mafuko Bread</span></div><div class="hero-product-note"><span class="bread-dot">✦</span><span><b>Made for every table</b><small>White · Brown · Sweet bread</small></span></div></div></div></section>
+<section class="hero hero-slider" id="home" aria-label="Mafuko Bread featured products">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="--hero-image:url('https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=2200&q=90')" data-label="Freshly baked bread">
+      <div class="hero-brand-pack" aria-label="Mafuko Bread">MAFUKO <span>BREAD</span></div>
+    </div>
+    <div class="hero-slide" style="--hero-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=2200&q=90')" data-label="Fresh bakery loaves"></div>
+    <div class="hero-slide" style="--hero-image:url('https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=2200&q=90')" data-label="Bread rolls and bakery treats"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-grid"><div class="hero-content">
+    <div class="eyebrow">A taste of home · Meru, Kenya</div>
+    <h1>Good bread brings <em>us together.</em></h1>
+    <p class="hero-copy">From the first slice at breakfast to the last bite shared around the table, make every moment a little more memorable with Mafuko Bread.</p>
+    <div class="actions"><a class="btn" href="#products">Explore our range <span>→</span></a><a class="btn secondary" href="#about">Discover Mafuko</a></div>
+    <div class="hero-highlights"><span><b>01</b> Everyday loaves</span><span><b>02</b> Brown &amp; sweet bread</span><span><b>03</b> Cakes &amp; pastries</span></div>
+    <p class="hero-note"><strong>Customer rating:</strong> 4.0 out of 5 · 336 Google reviews</p>
+  </div></div>
+  <div class="hero-controls" aria-label="Hero slideshow controls"><button type="button" class="hero-arrow prev" aria-label="Previous photo">‹</button><div class="hero-dots"><button class="hero-dot active" aria-label="Show photo 1"></button><button class="hero-dot" aria-label="Show photo 2"></button><button class="hero-dot" aria-label="Show photo 3"></button></div><button type="button" class="hero-arrow next" aria-label="Next photo">›</button></div>
+  <div class="hero-caption" aria-live="polite">Freshly baked bread</div>
+</section>
 <section class="section" id="quality"><div class="wrap"><div class="section-head"><div class="eyebrow">The Mafuko promise</div><h2>Simple goodness. Shared every day.</h2><p>A bakery brand experience built around the things people value most: good food, familiar moments and the joy of sharing.</p></div><div class="features"><article class="feature"><div class="feature-icon">✳</div><h3>Made for everyday</h3><p>A welcoming bread brand for breakfast tables, lunch breaks and everyday family moments.</p></article><article class="feature"><div class="feature-icon">♡</div><h3>Made to be shared</h3><p>Good food has a way of bringing people closer. Celebrate the little moments around the table.</p></article><article class="feature"><div class="feature-icon">⌖</div><h3>More than a bakery</h3><p>Mafuko also operates the Mafuko Fuel Department, serving the wider local community.</p></article></div></div></section>
 <section class="section products" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Discover the range</div><h2>A place for every craving.</h2><p>From everyday loaves to cakes and pastries, discover the bakery range produced by Mafuko Industries Limited.</p></div><div class="product-grid"><article class="product"><img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=900&q=80" alt="Sliced fresh bread"><div class="product-body"><h3>White &amp; round bread</h3><p>Everyday white loaves and round bread for breakfast, sandwiches and family meals.</p><span class="tag">Mafuko bread range</span></div></article><article class="product"><img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=80" alt="Freshly baked bread rolls"><div class="product-body"><h3>Brown, whole-wheat &amp; sweet bread</h3><p>A choice of brown and whole-wheat bread, alongside sweet bread for different tastes.</p><span class="tag">Mafuko bread range</span></div></article><article class="product"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" alt="Fresh bakery pastries"><div class="product-body"><h3>Cakes &amp; pastries</h3><p>Bakery treats for celebrations, sharing and everyday occasions.</p><span class="tag">Mafuko bakery range</span></div></article></div><p class="contact-note" style="text-align:center;margin-top:18px">Products are available through local shops, kiosks, supermarkets and the Mafuko gate kiosk. Ask the company about current availability and wholesale supply.</p></div></section>
 
@@ -139,6 +187,26 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 const menu=document.querySelector('.menu'), mobile=document.querySelector('.mobile-links');
 menu.addEventListener('click',()=>{const open=mobile.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
 mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+
+
+const heroSlides=[...document.querySelectorAll('.hero-slide')];
+const heroDots=[...document.querySelectorAll('.hero-dot')];
+const heroCaption=document.querySelector('.hero-caption');
+let heroIndex=0,heroTimer;
+function showHeroSlide(index){
+ heroIndex=(index+heroSlides.length)%heroSlides.length;
+ heroSlides.forEach((slide,i)=>slide.classList.toggle('active',i===heroIndex));
+ heroDots.forEach((dot,i)=>{dot.classList.toggle('active',i===heroIndex);dot.setAttribute('aria-pressed',String(i===heroIndex));});
+ heroCaption.textContent=heroSlides[heroIndex].dataset.label;
+}
+function restartHeroTimer(){clearInterval(heroTimer);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)heroTimer=setInterval(()=>showHeroSlide(heroIndex+1),5500);}
+document.querySelector('.hero-arrow.prev').addEventListener('click',()=>{showHeroSlide(heroIndex-1);restartHeroTimer();});
+document.querySelector('.hero-arrow.next').addEventListener('click',()=>{showHeroSlide(heroIndex+1);restartHeroTimer();});
+heroDots.forEach((dot,i)=>dot.addEventListener('click',()=>{showHeroSlide(i);restartHeroTimer();}));
+const heroSlider=document.querySelector('.hero-slider');
+heroSlider.addEventListener('mouseenter',()=>clearInterval(heroTimer));
+heroSlider.addEventListener('mouseleave',restartHeroTimer);
+showHeroSlide(0);restartHeroTimer();
 
 document.getElementById('year').textContent=new Date().getFullYear();
 function updateOpenStatus(){
