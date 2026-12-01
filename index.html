@@ -140,6 +140,29 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 
 /* Named customer review slider */
 .reviews-section{background:#fffaf2}.reviews-carousel{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;align-items:center;gap:13px}.reviews-viewport{overflow:hidden;min-width:0}.reviews-track{display:flex;gap:18px;transition:transform .65s cubic-bezier(.22,.7,.2,1);will-change:transform}.reviews-track .review-card{flex:0 0 calc((100% - 36px)/3);min-width:0;min-height:245px;background:#fff;border:1px solid #eadfce;box-shadow:0 8px 25px rgba(74,44,32,.055);padding:22px;border-radius:15px}.review-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}.review-avatar{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;background:#f3e2cc;color:#8a4824;font-weight:800;font-size:13px}.review-top h3{font:700 17px var(--sans);margin:0 0 3px;color:#432718}.review-top small,.review-extra{font-size:10px;color:#87796d}.review-stars{color:#e4a72f;letter-spacing:2px;font-size:15px;margin-bottom:10px}.reviews-track .review-card p{font-size:13px;line-height:1.65;color:#62564d;margin:0}.review-arrow{width:40px;height:40px;border:0;border-radius:50%;background:#4a2c20;color:#fff;font-size:27px;line-height:1;cursor:pointer;transition:.2s}.review-arrow:hover{background:#d97736;transform:scale(1.06)}.reviews-pagination{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px}.reviews-progress{height:4px;width:90px;border-radius:9px;background:linear-gradient(90deg,#d97736 0 35%,#eadfce 35%)}.reviews-pagination small{color:#88796c;font-size:10px}@media(max-width:800px){.reviews-track .review-card{flex-basis:calc((100% - 18px)/2)}}@media(max-width:520px){.reviews-carousel{grid-template-columns:30px minmax(0,1fr) 30px;gap:6px}.review-arrow{width:30px;height:30px;font-size:22px}.reviews-track .review-card{flex-basis:100%;min-height:225px;padding:19px}.reviews-pagination small{font-size:9px}}
+
+/* Organised, responsive brand footer */
+.site-footer{background:#2e1b13;color:#f8eee1;padding:62px 0 0;border-top:5px solid #d97736}
+.footer-main{display:grid;grid-template-columns:1.55fr .8fr .9fr 1.15fr;gap:48px;padding-bottom:48px}
+.footer-brand{display:inline-flex;align-items:center;gap:13px;color:#fff}
+.footer-mark{width:52px;height:52px;display:grid;place-items:center;background:#d97736;color:#fff;font:800 29px Georgia,serif;border-radius:14px 14px 14px 3px}
+.footer-brand strong{display:block;font:800 23px Georgia,serif;line-height:1.1}
+.footer-brand small{display:block;margin-top:6px;color:#d9b99a;font-size:9px;letter-spacing:.16em;font-weight:700}
+.footer-brand-col>p{max-width:310px;color:#cbb9a8;font-size:13px;line-height:1.8;margin:21px 0}
+.footer-cta{display:inline-flex;align-items:center;gap:18px;background:#d97736;color:#fff;padding:11px 18px;border-radius:4px;font-size:12px;font-weight:700;transition:.2s}
+.footer-cta:hover{background:#ef914c;transform:translateY(-2px)}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.footer-col h3{font:700 17px Georgia,serif;color:#fff;margin:4px 0 9px}
+.footer-col>a,.footer-col>p{font-size:12px;color:#cbb9a8;margin:0;line-height:1.8;transition:color .2s}
+.footer-col>a:hover{color:#f3bd70}
+.footer-contact>a{overflow-wrap:anywhere}
+.footer-contact .footer-map{color:#f0bd72;margin-top:4px}
+.footer-bottom{min-height:68px;border-top:1px solid #ffffff20;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.footer-bottom p,.footer-bottom>span{margin:0;color:#bca999;font-size:10px}
+.footer-bottom>span i{font-style:normal;color:#e28a55}
+.footer-credit strong{color:#f0bd72}
+@media(max-width:850px){.footer-main{grid-template-columns:1.3fr 1fr;gap:36px}.site-footer{padding-top:48px}}
+@media(max-width:520px){.footer-main{grid-template-columns:1fr 1fr;gap:30px 20px;padding-bottom:35px}.footer-brand-col{grid-column:1/-1}.footer-brand-col>p{max-width:100%}.footer-bottom{padding:17px 0;align-items:flex-start;flex-direction:column;gap:8px}.footer-col h3{font-size:16px}.footer-col>a,.footer-col>p{font-size:11px}}
 </style>
 </head>
 <body>
@@ -213,7 +236,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </div><form class="contact-card" id="contactForm"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Write your enquiry..." required></textarea><button class="btn" type="submit">Send enquiry <span>→</span></button><p class="contact-note">Your email application will open with your enquiry ready to send.</p></form></div></section>
 </main>
-<footer class="footer"><div class="wrap footer-row"><a class="brand" href="#home"><span class="mark">M</span><span class="brand-name">Mafuko Bread<small>Made to be shared</small></span></a><p>© <span id="year"></span> Mafuko Bread · Meru, Kenya</p><div class="credit">Website by<br><strong>Joshua Creatives</strong> · Creativity Meets Technology</div></div></footer>
+<footer class="site-footer">
+ <div class="wrap footer-main">
+  <div class="footer-brand-col">
+   <a class="footer-brand" href="#home"><span class="footer-mark">M</span><span><strong>Mafuko Bread</strong><small>MAFUKO INDUSTRIES LIMITED</small></span></a>
+   <p>Freshness in every bite. Bringing good food, familiar moments and the joy of sharing to tables across our community.</p>
+   <a class="footer-cta" href="#contact">Get in touch <span>→</span></a>
+  </div>
+  <div class="footer-col"><h3>Explore</h3><a href="#home">Home</a><a href="#about">About Mafuko</a><a href="#products">Our Products</a><a href="#reviews">Customer Reviews</a><a href="#quality">Our Promise</a></div>
+  <div class="footer-col"><h3>Our Products</h3><a href="#products">White Bread</a><a href="#products">Brown Bread</a><a href="#products">Sweet Bread</a><a href="#products">Round Bread</a><a href="#products">Cakes &amp; Pastries</a></div>
+  <div class="footer-col footer-contact"><h3>Contact us</h3><p>Meru – Maua Road, Maua,<br>Meru County, Kenya</p><a href="tel:+2546432196">+254 64 32196</a><a href="tel:+254643132197">+254 64 3132197</a><a href="mailto:info@mafuko.com">info@mafuko.com</a><a class="footer-map" href="https://www.google.com/maps/search/?api=1&amp;query=Meru%20Maua%20Road%2C%20Maua%2C%20Kenya" target="_blank" rel="noopener">View on Google Maps ↗</a></div>
+ </div>
+ <div class="wrap footer-bottom"><p>© <span id="year"></span> Mafuko Industries Limited. All rights reserved.</p><span>Made to be shared <i>♥</i></span><p class="footer-credit">Website by <strong>Joshua Creatives</strong> · Creativity Meets Technology</p></div>
+</footer>
 <script>
 const menu=document.querySelector('.menu'), mobile=document.querySelector('.mobile-links');
 menu.addEventListener('click',()=>{const open=mobile.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
