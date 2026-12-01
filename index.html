@@ -163,6 +163,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .footer-credit strong{color:#f0bd72}
 @media(max-width:850px){.footer-main{grid-template-columns:1.3fr 1fr;gap:36px}.site-footer{padding-top:48px}}
 @media(max-width:520px){.footer-main{grid-template-columns:1fr 1fr;gap:30px 20px;padding-bottom:35px}.footer-brand-col{grid-column:1/-1}.footer-brand-col>p{max-width:100%}.footer-bottom{padding:17px 0;align-items:flex-start;flex-direction:column;gap:8px}.footer-col h3{font-size:16px}.footer-col>a,.footer-col>p{font-size:11px}}
+
+/* Social media connection section */
+.social-section{padding:58px 0;background:#f7f0e5;border-top:1px solid #e9dfd2}
+.social-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.social-copy .eyebrow{margin-bottom:9px}.social-copy h2{font:700 clamp(30px,3.5vw,42px)/1.1 var(--serif);margin:0 0 9px;color:#4A2C20}.social-copy p{max-width:520px;color:#76695f;font-size:13px;margin:0}
+.social-facebook{display:flex;align-items:center;gap:14px;min-width:min(390px,100%);padding:17px 20px;background:#fff;border:1px solid #e9dfd2;border-radius:15px;box-shadow:0 8px 24px rgba(74,44,32,.05);transition:transform .2s,box-shadow .2s}
+.social-facebook:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(74,44,32,.1)}.facebook-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:50%;background:#1877f2;color:white;font:bold 32px Arial}.social-facebook strong,.social-facebook small{display:block}.social-facebook strong{font:700 16px var(--serif);color:#4A2C20}.social-facebook small{font-size:10px;color:#76695f;margin-top:3px}.social-facebook>b{margin-left:auto;color:#c7652d;font-size:20px}
+@media(max-width:650px){.social-inner{align-items:stretch;flex-direction:column;gap:22px}.social-facebook{min-width:0;width:100%}.social-section{padding:45px 0}}
 </style>
 </head>
 <body>
@@ -236,6 +244,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </div><form class="contact-card" id="contactForm"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Write your enquiry..." required></textarea><button class="btn" type="submit">Send enquiry <span>→</span></button><p class="contact-note">Your email application will open with your enquiry ready to send.</p></form></div></section>
 </main>
+<section class="social-section" id="socials"><div class="wrap social-inner"><div class="social-copy"><div class="eyebrow">Stay connected</div><h2>Follow Mafuko.</h2><p>Keep up with Mafuko Industries Limited, discover updates and stay connected with our community.</p></div><a class="social-facebook" href="https://www.facebook.com/search/pages/?q=Mafuko%20Industries%20Limited%2C%20MERU" target="_blank" rel="noopener noreferrer" aria-label="Find Mafuko Industries Limited, MERU on Facebook"><span class="facebook-icon">f</span><span><strong>Facebook</strong><small>Find Mafuko Industries Limited, MERU</small></span><b aria-hidden="true">↗</b></a></div></section>
 <footer class="site-footer">
  <div class="wrap footer-main">
   <div class="footer-brand-col">
